@@ -1,0 +1,80 @@
+html, body {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    border: 1px solid lightgray;
+    border-radius: 5px;
+    width: 600px;
+    margin: 0 auto;
+}
+
+.input-container {
+    display: flex;
+    justify-content: space-between;
+    width: 550px;
+    margin: 0 auto;
+    padding: 1em ;
+    gap: 18px;
+}
+
+.input-container select {
+    margin-right: auto;
+    width: 300px;
+    border-radius: 5px;
+    padding: 0.5em;
+}
+
+.input-container button {
+    border-radius: 5px;
+    border: 1px solid grey;
+    background-color: white;
+    font-size: 0.8rem;
+    padding: 0 1.2em;
+    cursor: pointer;
+}
+
+.input-container button:hover {
+    box-shadow: 0 0 3px gray;
+}
+
+input {
+    height: 35px;
+    border: none;
+}
+
+.palette {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    height: 80vh;
+    width: 550px;
+    margin: 0 auto;
+    padding: 0 1em;
+}
+
+.color {
+    height: 90%;
+    cursor: pointer;
+}
+
+p {
+    margin: 0;
+    text-align: center;
+    padding: 0.5em 0;
+}
+
+select {
+    appearance: none;        /* elimin stilul default */
+    background: white url("Selector.png") no-repeat right 10px center;
+    background-size: 16px;   /* dim icon */
+    padding-right: 30px;     
+}
+
+option {  
+    background: white;
+}
+
+option:checked {
+    font-weight: bold;
+}
